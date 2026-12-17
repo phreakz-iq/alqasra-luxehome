@@ -29,11 +29,6 @@ Each product page has its own URL, shows photos, name, material and size, says "
 
 
 
-About: a shop specialising in curtains, also offering ready-made sofas and beds, with free visits, measurements and fabric samples anywhere in the UAE. Do not invent history or awards.
-Gallery: album grid with a lightbox.
-Contact: WhatsApp (main), email hmyeahyea258@gmail.com, hours 10am to 10pm, address "Shop 00 (demo), Dubai China Mart", Instagram @alqasraluxe, and a Google map of Dubai China Mart beside a form. The form opens WhatsApp with the details filled in; no backend.
-State "No delivery service" here too.
-Add a reviews section with entries labelled "Sample review", controlled by a SHOW_REVIEWS flag.
 
 
 
